@@ -16,3 +16,5 @@ NeedsCompilation: no
 Packaged: 2026-12-15 05:51:40 UTC; artichoke
 Author: Alex Karman [aut, cre]
 Maintainer: Alex Karman <alexkarman@hotmail.com>
+URL: https://github.com/galaxycynara/stereoAI
+BugReports: https://github.com/galaxycynara/stereoAI/issues
