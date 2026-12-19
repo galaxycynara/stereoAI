@@ -1,0 +1,18 @@
+Package: stereoAI
+Title: AI-Powered Monocular Depth Estimation and Stereo 3D Rendering
+Version: 0.1.0
+Authors@R: person("Alex", "Karman", email = "alexkarman@hotmail.com", role = c("aut", "cre"))
+Description: Uses Depth Anything V2 via reticulate to infer monocular depth maps
+    from 2D photographs and renders Red/Cyan anaglyphs or side-by-side stereopairs
+    with optional OpenCV edge inpainting, auto-resizing, and 16-bit depth sidecar caching.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: imager, magick, reticulate, stats, tools
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-12-15 05:51:40 UTC; artichoke
+Author: Alex Karman [aut, cre]
+Maintainer: Alex Karman <alexkarman@hotmail.com>
