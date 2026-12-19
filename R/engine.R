@@ -41,7 +41,9 @@ init_stereo_engine <- function(env_name = "r-stereo-ai", device = "cpu", load_ai
 save_depth_sidecar <- function(depth_norm, depth_path, py) {
 
   # python needs this to recognize "~" paths
-  depth_path  <- path.expand(depth_path)
+  if (!is.null(depth_path)) {
+    depth_path <- path.expand(depth_path)
+  }
 
   depth_16 <- round(depth_norm * 65535)
   depth_uint16 <- py$np$array(depth_16, dtype = "uint16")
@@ -51,7 +53,9 @@ save_depth_sidecar <- function(depth_norm, depth_path, py) {
 load_depth_sidecar <- function(depth_path, target_w, target_h, py) {
 
   # python needs this to recognize "~" paths
-  depth_path  <- path.expand(depth_path)
+  if (!is.null(depth_path)) {
+    depth_path <- path.expand(depth_path)
+  }
 
   raw_depth <- py$cv2$imread(depth_path, py$cv2$IMREAD_UNCHANGED)
   if (is.null(raw_depth)) stop("Could not read sidecar depth file: ", depth_path)

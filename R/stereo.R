@@ -53,7 +53,9 @@ process_single_photo <- function(image_path,
   # python needs this to recognize "~" paths
   image_path  <- path.expand(image_path)
   output_path <- path.expand(output_path)
-  depth_path  <- path.expand(depth_path)
+  if (!is.null(depth_path)) {
+    depth_path <- path.expand(depth_path)
+  }
 
   mode <- match.arg(mode)
   layout <- match.arg(layout)
