@@ -24,7 +24,7 @@ stereoAI relies on a dedicated Python virtual environment (r-stereo-ai) to run i
 
 Run install_stereo_ai() once after installing the R package to create the Python virtual environment and install required dependencies:
 
-``r
+```r
 library(stereoAI)
 install_stereo_ai()
 Use code with caution.
